@@ -1,0 +1,49 @@
+{
+  "title": "BRRI dhan28 paddy seed — test slip, per-bigha rate | MAATRIR MAATI",
+  "description": "Certified BRRI dhan28 boro paddy seed from a family agro shop in Bogura. Germination and purity on every lot, seed rate per bigha, pack sizes and a land-size dosage calculator. Order on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "BRRI dhan28 paddy seed — certified, with test slip",
+    "description": "Germination 96%, purity 99%, 8 kg per bigha. Certified seed weighed in front of you in Sadar Bazar, Bogura.",
+    "type": "product"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "BRRI dhan28 paddy seed — certified, with test slip",
+    "description": "Germination and purity on every lot, seed rate per bigha, dosage calculator for your own land."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Seed &amp; fertiliser",
+        "item": "/#products"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "BRRI dhan28 paddy seed",
+        "item": "/product?id=brri-dhan28"
+      }
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta id=\"meta-theme-color\" name=\"theme-color\" content=\"#FBF7EF\">"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#2F6B3C",
+    "primaryContrast": "#FBF7EF",
+    "background": "#FBF7EF",
+    "surface": "#FFFDF8",
+    "surfaceAlt": "#F3EADA",
+    "text": "#1B1A15",
+    "muted": "#6A6051",
+    "border": "rgba(27, 26, 21, 0.13)"
+  },
+  "fonts": {
+    "heading": "'Fraunces', 'Lora', 'Georgia', serif",
+    "body": "'Inter', system-ui, sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

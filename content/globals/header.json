@@ -1,0 +1,39 @@
+{
+  "links": [
+    {
+      "text": "Home",
+      "href": "/",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Order",
+      "href": "/order",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Policy",
+      "href": "/policy",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Product",
+      "href": "/product",
+      "target": null,
+      "rel": null,
+      "title": null
+    }
+  ],
+  "cta": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

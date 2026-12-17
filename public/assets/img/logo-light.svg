@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Agro shop sprout mark">
+  <defs>
+    <linearGradient id="lg" x1="18" y1="76" x2="80" y2="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2F6B3C"/>
+      <stop offset="1" stop-color="#4E8F52"/>
+    </linearGradient>
+    <linearGradient id="lgGold" x1="28" y1="60" x2="70" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D9A13B"/>
+      <stop offset="1" stop-color="#EDC169"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="92" height="92" rx="26" fill="#FBF7EF"/>
+  <rect x="2" y="2" width="92" height="92" rx="26" fill="none" stroke="#1B1A15" stroke-opacity=".10" stroke-width="2"/>
+  <!-- soil arc -->
+  <path d="M14 70c0 0 10 8 34 8s34-8 34-8" fill="none" stroke="#4A3627" stroke-width="4.5" stroke-linecap="round" opacity=".55"/>
+  <!-- stem -->
+  <path d="M48 74c0-12 0-22 0-32" fill="none" stroke="url(#lg)" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- left leaf -->
+  <path d="M47.5 54c-9 1-16-4-18-13 10-1 16 4 18 13z" fill="url(#lg)"/>
+  <!-- right gold leaf -->
+  <path d="M48.5 46c8-2 18-1 24 6-8 4-19 3-24-6z" fill="url(#lgGold)"/>
+  <!-- seed -->
+  <path d="M48 31c-5-4-5-11 0-16 5 5 5 12 0 16z" fill="#D9A13B" opacity=".9"/>
+</svg>

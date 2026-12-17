@@ -1,0 +1,116 @@
+{
+  "title": "MAATRIR MAATI — Certified seed, fertiliser & honest advice | Bogura",
+  "description": "A family agro shop in Bogura: certified paddy, wheat, maize and vegetable seed with test slips, fertiliser by the sack, bio-pesticide and small tools. Per-bigha dosage, seasonal advice and ordering on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "MAATRIR MAATI — Certified seed, honest advice",
+    "description": "Seed, fertiliser and field advice for Rabi and Kharif, from a family shop in Sadar Bazar, Bogura. Order on WhatsApp, pay on delivery or bKash.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "MAATRIR MAATI — Certified seed, honest advice",
+    "description": "Certified seed with test slips, fertiliser by the sack and plain-spoken seasonal advice from Bogura."
+  },
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Store",
+      "name": "MAATRIR MAATI",
+      "alternateName": "মায়ের মাটি",
+      "description": "Agro farm and seed store in Bogura selling certified seed, fertiliser, bio-pesticide and small tools with per-bigha dosage advice.",
+      "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1200&q=80&auto=format&fit=crop",
+      "telephone": "+8801817807594",
+      "email": "hello@matrirmaati.com",
+      "currenciesAccepted": "BDT",
+      "paymentAccepted": "Cash on delivery, bKash, Nagad",
+      "priceRange": "৳৳",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Sadar Bazar",
+        "addressLocality": "Bogura",
+        "postalCode": "5800",
+        "addressRegion": "Rajshahi",
+        "addressCountry": "BD"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday",
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "08:00",
+          "closes": "20:00"
+        }
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Product",
+            "name": "BRRI dhan28 certified paddy seed"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Product",
+            "name": "TSP fertiliser 50 kg"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Product",
+            "name": "Knapsack sprayer 16 litre"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the seed certified?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every seed lot comes with a test slip for germination and purity, and we keep the slip at the counter so you can read the lot number before you pay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is delivery charged?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Delivery is ৳80 inside Dhaka city and ৳150 to any other district, free once the basket reaches ৳3,000. Seed and fertiliser travel by bus parcel or local courier, and we send the parcel number on WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much seed do I need for my land?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the dosage calculator on any product page: enter your area in bigha, acre or decimal and it converts with the shop's own unit settings, then multiplies by the seed rate per bigha. It is a guide, not a guarantee."
+          }
+        }
+      ]
+    }
+  ],
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta id=\"meta-theme-color\" name=\"theme-color\" content=\"#FBF7EF\">"
+  ]
+}

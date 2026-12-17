@@ -1,0 +1,564 @@
+{
+  "link1": {
+    "text": "Skip to main content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Rabi sowing window is open — wheat, mustard and boro seed are on the shelf.",
+  "link2": {
+    "text": "See what to sow now",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 40,
+    "height": 40,
+    "loading": "eager"
+  },
+  "image2": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 40,
+    "height": 40,
+    "loading": "eager"
+  },
+  "text2": "MAATRIR MAATI",
+  "text3": "Certified seed · Bogura",
+  "link3": {
+    "text": "Seeds",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Fertiliser",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Tools",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Advisory",
+    "href": "#advisory",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Dealers",
+    "href": "#dealers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "Rabi",
+  "text5": "Kharif",
+  "text6": "All",
+  "text7": "Basket",
+  "text8": "Your basket",
+  "text9": "Subtotal, delivery added at order",
+  "text10": "৳0",
+  "link9": {
+    "text": "Review order",
+    "href": "/order",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text11": "Nothing is charged here. You confirm everything on WhatsApp with the shop.",
+  "image3": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 40,
+    "height": 40,
+    "loading": "eager"
+  },
+  "text12": "MAATRIR MAATI",
+  "text13": "Certified seed · Bogura",
+  "link10": {
+    "text": "Seeds",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Fertiliser",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Tools",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Advisory",
+    "href": "#advisory",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Dealers",
+    "href": "#dealers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Policies",
+    "href": "/policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text14": "Rabi",
+  "text15": "Kharif",
+  "text16": "All",
+  "link17": {
+    "text": "Ask on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text17": "+880 1817 8075 94",
+  "text18": "Switch theme",
+  "text19": "Certified seed, honest advice",
+  "text20": "Good seed decides",
+  "text21": "the whole season.",
+  "text22": "We are a family agro shop in Sadar Bazar, Bogura. Certified paddy, wheat, maize and vegetable seed with the test slip at the counter, fertiliser weighed in front of you, and a phone number that someone actually picks up when your crop looks wrong.",
+  "link18": {
+    "text": "Browse this season's seed",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "How much do I need?",
+    "href": "#calculator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text23": "Test slip with every lot",
+  "text24": "৳150",
+  "text25": "delivery, anywhere in Bangladesh",
+  "text26": "Free above",
+  "text27": "৳3,000",
+  "text28": "Season",
+  "text29": "Rabi · Nov–Mar",
+  "text30": "Kharif · Apr–Oct",
+  "text31": "All year",
+  "text32": "Jump to crop",
+  "text33": "Rice",
+  "text34": "ধান",
+  "text35": "Wheat",
+  "text36": "Maize",
+  "text37": "Jute",
+  "text38": "Vegetables",
+  "image4": {
+    "src": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1100&q=80&auto=format&fit=crop",
+    "alt": "A farmer holding a young paddy seedling in the field at golden hour",
+    "title": null,
+    "width": 880,
+    "height": 968,
+    "loading": "eager"
+  },
+  "text39": "Bogura · seedlings checked before they leave the shop",
+  "text40": "8 kg / bigha",
+  "text41": "BRRI dhan28 seed rate",
+  "text42": "Certified",
+  "text43": "Rabi",
+  "text44": "BRRI dhan28",
+  "text45": "paddy seed",
+  "text46": "96% germ",
+  "text47": "8 kg/bigha",
+  "text48": "Season timeline",
+  "text49": "Two windows, two different plans",
+  "text50": "Pick a season and the whole page follows: the seed grid, the field notes and the packet sitting on the hero photo all change together.",
+  "text51": "On the shelf",
+  "text52": "Seed, fertiliser and tools for this season",
+  "text53": "Prices are per pack, weighed in front of you. Every seed line shows germination, purity and the rate we sow at per bigha.",
+  "text54": "Search seed, fertiliser or tools",
+  "text55": "Loading products…",
+  "text56": "Reset",
+  "text57": "Filter by type",
+  "text58": "All types",
+  "text59": "Seed",
+  "text60": "Fertiliser",
+  "text61": "Bio-pesticide",
+  "text62": "Tools",
+  "text63": "Nothing matched that",
+  "text64": "Try a crop name, a shorter word, or clear the season switch. If you cannot find a variety, ask us — we can bring it from the Bogura wholesale market in a day.",
+  "text65": "Clear filters",
+  "link20": {
+    "text": "Ask on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text66": "Show more products",
+  "text67": "Dosage, without guesswork",
+  "text68": "How much seed for",
+  "text69": "your",
+  "text70": "land?",
+  "text71": "Bigha, acre or decimal — say the area the way you measure it and we convert it with the shop's own numbers. You get kilos, the packs to carry home, and what it costs.",
+  "text72": "1 acre = 3 bigha · 1 bigha = 33 decimal.",
+  "text73": "Rates are the tested seed rate per bigha for line sowing. Broadcasting needs more seed, so tell us if that is your method.",
+  "text74": "A guide, not a promise",
+  "text75": "Germination, soil preparation and spacing move the number up or down.",
+  "text76": "Fertiliser rates follow the crop, not the bag — split urea, never one heavy dose.",
+  "text77": "For a field you are unsure about, call the shop before you buy extra.",
+  "link21": {
+    "text": "Full calculator with pack choice",
+    "href": "/product?id=brri-dhan28#dosage",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Send me my land size",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text78": "Quick per-bigha calculator",
+  "text79": "Crop and product",
+  "text80": "Your land",
+  "text81": "Unit",
+  "text82": "bigha",
+  "text83": "acre",
+  "text84": "decimal",
+  "text85": "Needed for that land",
+  "text86": "8 kg",
+  "text87": "2 × 4 kg packs",
+  "text88": "৳640",
+  "text89": "Formula:",
+  "text90": ", then",
+  "text91": ". Pack suggestion rounds up to the nearest pack size we stock. Prices exclude delivery.",
+  "link23": {
+    "text": "Open this product",
+    "href": "/product?id=brri-dhan28",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text92": "Field notebook",
+  "text93": "Sowing window, spacing, water, pests",
+  "text94": "The notes we keep behind the counter, written the way we say them out loud. Open your crop and read the whole page before you buy anything.",
+  "text95": "Field notes · this season",
+  "text96": "Advisory notes by crop",
+  "text97": "Notes are crop-level guidance from our own plots and the upazila agriculture office. They are not a substitute for a field visit when a disease is already spreading.",
+  "text98": "“Cold fog in Poush is the real enemy, not insects. Warm water, warm seedbed, and no urea top-dress in a cold week.”",
+  "text99": "— Abdul Malek, Sherpur",
+  "text100": "Need a person, not a page?",
+  "text101": "Send a photo of the leaf or the field. We answer during shop hours and say honestly when the answer needs a visit.",
+  "link24": {
+    "text": "WhatsApp the shop",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Call during shop hours",
+    "href": "tel:+8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image5": {
+    "src": "https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=900&q=75&auto=format&fit=crop",
+    "alt": "Rows of young vegetable seedlings growing in prepared soil",
+    "title": null,
+    "width": 360,
+    "height": 270,
+    "loading": "lazy"
+  },
+  "text102": "From our customers",
+  "text103": "What changed on their land",
+  "text104": "Farmer-reported observations, written down as they told us. No advertised yield promises — your soil, water and timing decide the harvest.",
+  "text105": "Where to find us",
+  "text106": "Dealer locator",
+  "text107": "Our own counter is in Sadar Bazar, Bogura. Around the region we work with shops we have known for years — call before you travel, stock moves fast in season.",
+  "text108": "Filter dealers by district",
+  "text109": "All districts",
+  "text110": "Dealer stock is updated by phone, not by a live system. If a shop is out, we send your parcel from Bogura instead.",
+  "text111": "Our own counter",
+  "text112": "Sadar Bazar, Bogura",
+  "text113": "Beside the old grain market. Seed sacks are open for you to check the lot number before you pay. Tea is free, advice is free.",
+  "text114": "Sat–Thu · 8:00–20:00",
+  "link26": {
+    "text": "+880 1817 8075 94",
+    "href": "tel:+8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text115": "Sadar Bazar, Bogura 5800",
+  "link27": {
+    "text": "Ask if it is in stock",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text116": "Delivery, in plain words",
+  "text117": "৳80",
+  "text118": "inside Dhaka city.",
+  "text119": "৳150",
+  "text120": "to any other district.",
+  "text121": "Free once the basket reaches",
+  "text122": "৳3,000",
+  "text123": "Seed travels in a paper-lined sack, not polythene. No cold chain needed.",
+  "text124": "Straight answers",
+  "text125": "Questions we hear every week",
+  "text126": "Ordering, step by step",
+  "text127": "Put what you need in the basket.",
+  "text128": "Fill in name, phone, village and district.",
+  "text129": "Press the WhatsApp button — the message is written for you.",
+  "text130": "Press send in WhatsApp. We reply with stock, delivery and payment.",
+  "link28": {
+    "text": "Start an order",
+    "href": "/order",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Delivery policy",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text131": "Your details stay in this browser only. Nothing is charged or published on this site — the shop confirms everything on WhatsApp.",
+  "image6": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 42,
+    "height": 42,
+    "loading": "eager"
+  },
+  "text132": "MAATRIR MAATI",
+  "text133": "A family agro shop serving farmers around Bogura for three seasons. Certified seed, fertiliser, bio-pesticide and small tools — and a phone number that works when your crop needs an answer.",
+  "text134": "Shop",
+  "link30": {
+    "text": "Certified seed",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Fertiliser by the sack",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Bio-pesticide",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Sprayers & tools",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "This season's stock",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text135": "Advisory",
+  "link35": {
+    "text": "Sowing calendar",
+    "href": "#advisory",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Spacing & seed rate",
+    "href": "#advisory",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "Irrigation schedule",
+    "href": "#advisory",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link38": {
+    "text": "Dosage guide",
+    "href": "#calculator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link39": {
+    "text": "Common pests",
+    "href": "#advisory",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text136": "Help",
+  "link40": {
+    "text": "How ordering works",
+    "href": "/order",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link41": {
+    "text": "Delivery & charges",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link42": {
+    "text": "Return policy",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link43": {
+    "text": "FAQ",
+    "href": "#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link44": {
+    "text": "Privacy & terms",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text137": "Contact",
+  "text138": "WhatsApp",
+  "text139": "+880 1817 8075 94",
+  "link45": {
+    "text": "Call the counter",
+    "href": "tel:+8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text140": "hello@matrirmaati.com",
+  "text141": "Sadar Bazar, Bogura 5800",
+  "text142": "Sat–Thu · 8:00–20:00",
+  "text143": "Sowing calendar",
+  "text144": "Aman nursery · Jun–Jul",
+  "text145": "Rabi wheat & mustard · Nov 15–Dec 5",
+  "text146": "Boro seedbed · Nov 10–20",
+  "text147": "Jute · late Mar–Apr",
+  "text148": "Mung bean · Feb–Mar",
+  "text149": "Get sowing reminders on WhatsApp",
+  "text150": "One short message when the window opens for your crop. No offers, no spam.",
+  "link46": {
+    "text": "Send me reminders",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text151": "2025",
+  "text152": "MAATRIR MAATI · Sadar Bazar, Bogura · All rights reserved.",
+  "link47": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link48": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link49": {
+    "text": "Refund",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link50": {
+    "text": "Delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text153": "bKash",
+  "text154": "Nagad",
+  "text155": "Cash on delivery",
+  "link51": {
+    "text": "Back to top ↑",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text156": "Ask about seed",
+  "text157": "Need help choosing seed? Send your crop and land size."
+}

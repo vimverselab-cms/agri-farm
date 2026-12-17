@@ -1,0 +1,71 @@
+{
+  "title": "Privacy, terms, refund & delivery policy | MAATRIR MAATI",
+  "description": "How MAATRIR MAATI handles your details, what our seed and fertiliser terms are, when a return is accepted and how delivery is charged — written in plain words for farmers in Bangladesh.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Privacy, terms, refund & delivery — MAATRIR MAATI",
+    "description": "Your details stay in your own browser, seed returns are possible while the bag is sealed, and delivery is ৳80 inside Dhaka or ৳150 anywhere else. Read the full policy in plain words.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Privacy, terms, refund & delivery — MAATRIR MAATI",
+    "description": "The four policies that matter to a farmer buying seed: privacy, terms, returns and delivery."
+  },
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Privacy, terms, refund and delivery policy",
+      "description": "Plain-word policies for the MAATRIR MAATI agro shop in Bogura: privacy, terms of sale, seed returns and delivery charges.",
+      "inLanguage": "en-BD",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "MAATRIR MAATI",
+        "url": "/"
+      },
+      "publisher": {
+        "@type": "Store",
+        "name": "MAATRIR MAATI",
+        "telephone": "+8801817807594",
+        "email": "hello@matrirmaati.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Sadar Bazar",
+          "addressLocality": "Bogura",
+          "postalCode": "5800",
+          "addressCountry": "BD"
+        }
+      },
+      "dateModified": "2025-11-01"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Policies",
+          "item": "/policy"
+        }
+      ]
+    }
+  ],
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta id=\"meta-theme-color\" name=\"theme-color\" content=\"#FBF7EF\">"
+  ]
+}
